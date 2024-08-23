@@ -1,0 +1,19 @@
+Hammers are a mining tool that allows the user to break blocks in a 3x3 block square around the targeted block. The blocks you will mine will be highlighted, not just the block you are targeting.
+
+### Materials
+
+Currently, you can craft a Hammer using the following tool materials:
+* Wood
+* Stone
+* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper_Tools)
+* Iron
+* Gold
+* Diamond
+* Netherite
+* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized_Di-Emerald_Tools)
+
+### Crafting
+
+Hammers can be crafted by following the pattern below, replacing the diamond and diamond block with the corresponding item and block from the materials listed above
+
+![Hammer Crafting](https://beanxxbot.com/pictures/HammerCrafting.png)
