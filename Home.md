@@ -14,7 +14,7 @@ As stated in the [README](https://github.com/Beanxxbot/instrumentus?tab=readme-o
 
 ## Supported Versions & ModLoaders
 
-Instrumentus' new features will always be working towards the current major version of Minecraft. At this point, backporting features is _not_ something that I am going to consider. If someone is interested in assisting with the backporting of features, please contact me via Discord (beanxxbot), [CurseForge](https://www.curseforge.com/members/beanbot/projects), or directly here on GitHub.
+Instrumentus' new features will always be working towards the current major version of Minecraft. At this point, backporting features is _not_ something that I personally will be undertaking. If someone is interested in assisting with the backporting of features, please contact me via Discord (beanxxbot), [CurseForge](https://www.curseforge.com/members/beanbot/projects), or directly here on GitHub.
 
 Starting with version 1.20.4-2.4.2, Instrumentus will exclusively be releasing feature and Minecraft Version updates on NeoForge. Please do not ask me to port the mod to a later version of forge. I will consider PRs for later forge updates, please do not Fork and redistribute as a Forge mod, I would rather it all be included under the Instrumentus name. If someone is interested in regularly maintaining the forge version, feel free to reach out, but due to my feelings on the whole Forge-NeoForge situation, I'll only be working on NeoForge.
 
