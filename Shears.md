@@ -4,11 +4,11 @@ Instrumentus adds variants for shears in every tool material. They behave identi
 Currently, Shears are available in the following materials
 * Wood
 * Stone
-* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper_Tools)
+* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper-Tools)
 * Gold
 * Diamond
 * Netherite
-* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized_Di-Emerald_Tools)
+* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized-Di-Emerald-Tools)
 
 ### Crafting
 
