@@ -14,7 +14,9 @@ Currently, you can craft a Paxel using the following tool materials:
 
 ### Crafting
 
-![Paxel Crafting](https://beanxxbot.com/pictures/Paxel_Crafting.png)
+Paxels can be crafted following the pattern below, replacing the diamond tools with same tools made of any of the materials listed above.
+
+![Paxel Crafting](https://beanxxbot.com/pictures/PaxelCrafting2.png)
 
 ### Trivia!
 
