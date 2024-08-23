@@ -14,7 +14,7 @@ Currently, you can craft a Paxel using the following tool materials:
 
 ### Crafting
 
-![Paxel Crafting](https://beanxxbot.com/pictures/PaxelCrafting.png)
+![Paxel Crafting](https://beanxxbot.com/pictures/Paxel_Crafting.png)
 
 ### Trivia!
 
