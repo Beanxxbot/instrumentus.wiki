@@ -2,6 +2,8 @@ Welcome to the **Instrumentus** wiki
 
 Here you can find detailed information on all of the features in the mod, configuring the mod, and information about contributing to the mod. I'm attempting to keep this wiki up to date with the features of Instrumentus as they are added - if there is missing information (and the update is not extremely recent) please let me know, and I'll be sure to get it updated.
 
+The wiki is broken by feature-set, similarly to the configuration file of the mod itself.
+
 Please note that this wiki will always be referring to the latest version of the mod.
 
 ## Contributing
