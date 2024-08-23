@@ -5,12 +5,12 @@ The Sickle is a custom tool inspired by the old sickles from RedPower mod, this 
 Currently, Sickles can be crafted using the following materials:
 * Wood
 * Stone
-* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper_Tools)
+* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper-Tools)
 * Iron
 * Gold
 * Diamond
 * Netherite
-* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized_Di-Emerald_Tools)
+* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized-Di-Emerald-Tools)
 
 ### Crafting
 
