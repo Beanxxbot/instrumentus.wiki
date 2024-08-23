@@ -5,12 +5,12 @@ Knives are a tool that have a single purpose - to harvest plant fibers from tall
 Currently, you can craft a Knife using the following tool materials:
 * Wood
 * Stone
-* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper_Tools)
+* [Copper](https://github.com/Beanxxbot/instrumentus/wiki/Copper-Tools)
 * Iron
 * Gold
 * Diamond
 * Netherite
-* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized_Di-Emerald_Tools)
+* [Energized Di-Emerald](https://github.com/Beanxxbot/instrumentus/wiki/Energized-Di-Emerald-Tools)
 
 ### Crafting
 
